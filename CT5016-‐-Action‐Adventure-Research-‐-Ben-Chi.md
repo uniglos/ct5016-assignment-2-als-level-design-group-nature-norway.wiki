@@ -15,5 +15,7 @@ Overall, Game Science (2024) and Santa Monica Studio (2022) have developed these
 
 # References
 https://www.rockpapershotgun.com/black-myth-wukong-journal-entries 10/02/2026
+
 https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ 10/02/2026
+
 https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions 12/02/2026
