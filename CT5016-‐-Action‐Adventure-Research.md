@@ -1,3 +1,5 @@
+> Ben Chi
+
 # Black Myth: Wukong
 Black Myth: Wukong (Game Science, 2024) is a third person action-adventure game which follows a protagonist who is destined to find six of the missing relics that corresponds to the Sun Wukong’s six senses. Many combat encounters are designed to be represent their designated areas in each chapter. The very first combat encounters in the game introduce the first Yaoguai King boss fight in a way that suits the narrative in an open space environment. This teaches the players the mechanics of the game where they can try different abilities in their arsenal. The cutscene then shifts to the main protagonist named The Destined One who is setting out to the Journey to the West to reclaim the Six Senses of Sun Wukong. The game then opens to the first chapter of the game where they introduce Lessar Yaoguai enemies, this also teaches the players to manage their surrounding in tight compacted areas. During the exploration, the player has now been introduced a new mechanic called Four Banes Resistance where the Lessar Yaoguai, Yaoguai Kings and Yaoguai Chief will use in their fight that will affect them. 
 
