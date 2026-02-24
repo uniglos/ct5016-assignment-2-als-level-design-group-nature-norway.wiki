@@ -3,12 +3,6 @@ Black Myth: Wukong (Game Science, 2024) is a third person action-adventure game 
 
 Most popular third person action-adventure games would have the protagonist to interact with the NPCs by having the dialogues. However, Game Science (2024) have developed a game where the hero is mute. This makes the player to project their own thoughts onto the hero itself to make them feel immerse in the game. The Old Monkey acts a herald to set the hero on the journey to reclaim the Six Relics. The ally was introduced mid-way to the end of Chapter 3 is called Zhu Bajie who is a well-known companion to Sun Wukong. Each chapters have a Threshold Guardians that acts a henchman to test the hero abilities before facing The Shadow at the end of the chapters.
 
-# References
-https://www.rockpapershotgun.com/black-myth-wukong-journal-entries 10/02/2026
-https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ 10/02/2026
-https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions 12/02/2026
-
-
 # God of War Ragnarok
 God of War Ragnarok (Santa Monica Studio, 2022) is a third person action-adventure game which follows a returning well-known protagonist, Kratos, in the God of War franchise. Many puzzle encounters are designed to be unique with the environment. The very first puzzle encounter was in Svartalheim where the players are taught to use the environment to their advantage with their returning weapon Leviathan Axe to solve the Water Wheel Puzzle. However, there are many other environmental puzzles that also requires another weapon from God of War franchise, the Blade of Chaos. Later in the narrative story, the game introduces the player a returning weapon that Kratos uses back in the God of War II (2007) which was the Spear but later renamed to Draupnir Spear as it was forged from the Draupnir Ring.
 
@@ -18,3 +12,8 @@ The title Ragnarok was hinted back in God of War (2018) end game where Fimbulwin
 Kratos was the primary mentor to Atreus in God of War (2018), but when Mimir joined them, he eventually became the primary mentor in Ragnarok, giving them wisdom, Norse knowledge, lore, strategy and navigating the war against Odin who is the Shadow of the narrative. There are multiple Threshold Guardians such as Thor and Heimdall that protects The Shadow that test the hero abilities before facing the main threat of the narrative. The other character archetypes that Odin was The Shapeshifter. Throughout the narrative, there is a moment where imposter Tyr reveals himself as Odin to misguide the player and keeps them on edge.
 
 Overall, Game Science (2024) and Santa Monica Studio (2022) have developed these two popular action-adventure games in their unique way. For example, Black Myth: Wukong uses a narrative story as well as balancing the fast-pacing combat and enemies in the environment. Furthermore, God of War Ragnarok uses a continuous narrative story from God of War (2018) with its unique combat and returning puzzle mechanics that the players recognise.
+
+# References
+https://www.rockpapershotgun.com/black-myth-wukong-journal-entries 10/02/2026
+https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ 10/02/2026
+https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions 12/02/2026
