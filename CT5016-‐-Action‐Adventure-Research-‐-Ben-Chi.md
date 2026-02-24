@@ -3,6 +3,10 @@ Black Myth: Wukong (Game Science, 2024) is a third person action-adventure game 
 
 Most popular third person action-adventure games would have the protagonist to interact with the NPCs by having the dialogues. However, Game Science (2024) have developed a game where the hero is mute. This makes the player to project their own thoughts onto the hero itself to make them feel immerse in the game. The Old Monkey acts a herald to set the hero on the journey to reclaim the Six Relics. The ally was introduced mid-way to the end of Chapter 3 is called Zhu Bajie who is a well-known companion to Sun Wukong. Each chapters have a Threshold Guardians that acts a henchman to test the hero abilities before facing The Shadow at the end of the chapters.
 
+# References
+https://www.rockpapershotgun.com/black-myth-wukong-journal-entries 10/02/2026
+https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ 10/02/2026
+https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions 12/02/2026
 
 
 # God of War Ragnarok
