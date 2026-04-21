@@ -17,7 +17,7 @@ The hero has found himself infront of Asgard walls where the The Threshold Guard
 
 # Node Maps
 
-Coming Soon...
+<img width="512" height="531" alt="Node Map" src="https://github.com/user-attachments/assets/f81c94c7-79d2-42bc-b18f-a2543f615bb6" />
 
 # Top-Down Plan Map
 
