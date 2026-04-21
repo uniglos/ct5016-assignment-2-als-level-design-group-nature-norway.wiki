@@ -1,5 +1,3 @@
-# First Playtest Session
-
 <img width="854" height="474" alt="image" src="https://github.com/user-attachments/assets/564cc48e-09f9-40b1-9552-5a7f1689502f" />
 
 27% of people have stated both both levels would like to have a puzzle mechanic to make more interesting. This will be taken into account when it comes to the next playtest.
