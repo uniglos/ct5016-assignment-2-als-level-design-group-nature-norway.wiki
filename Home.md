@@ -8,3 +8,10 @@ Later in the game, the player will reach Alfheim. The arena designs become much 
 The common theme throughout the entire experience of God of War is that the lighting, enemy placement, and story objectives visible in the distance subtly guide players through the narrative while preserving the game’s cinematic design.
 
 In contrast, Control utilises combat encounters set in large, open and highly vertical spaces in an entirely indoor setting. Many areas in the Oldest House, where the game is set, consist of rooms with multiple levels and balconies, as well as offices and destructible cover. These features enable enemies to attack from every angle across multiple elevations, requiring the player to constantly move to stay ahead. Each area is filled with office equipment and machinery, which can be telekinetically used as weapons, and many walls can be destroyed. This means the environment can always change, keeping the fights exciting and the player invested. Later in the game, the player gains the ability to fly, which unlocks even more opportunities in combat as well as exploration. Players can now reach places or rooms that were inaccessible before. This introduces backtracking and gives the player new reasons to explore areas they have already visited. The player guidance in Control is minimal, but still present. The setting of a maze-like office building means corridors and rooms can feel repetitive and claustrophobic, which is intended, but the game uses landmarks in certain rooms that contrast this aesthetic to orient the player, like the power plants and quarries. Furthermore, the main paths are usually wider and well-lit, being more inviting for players, and the optional paths are narrower, darker or more cluttered at times. Enemy placement also acts as a subtle guide leading players to the next narrative objective.
+
+# 
+  
+References  
+
+Control (2019):  https://www.linkedin.com/pulse/level-design-analysis-control-khai-whyte-dt3ie  
+God of War (2018):  https://www.gamedeveloper.com/design/level-design-case-study---recreating-the-first-level-in-god-of-war-2018-
