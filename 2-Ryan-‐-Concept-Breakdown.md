@@ -7,5 +7,5 @@ The first level is set in Midgard, the equivalent of Earth in Norse mythology. I
   
 <img width="1165" height="817" alt="image" src="https://github.com/user-attachments/assets/91cc6a81-8d3c-4fe7-9d97-34bbd5a2252d" />
 
-# Node Map  
+##  Node Map  
 <img width="606" height="1079" alt="image" src="https://github.com/user-attachments/assets/9e9e76aa-9290-41c3-8f25-f4136c3c3610" />
