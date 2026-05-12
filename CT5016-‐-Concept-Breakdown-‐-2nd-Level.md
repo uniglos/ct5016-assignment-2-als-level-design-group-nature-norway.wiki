@@ -1,10 +1,5 @@
 > Ben Chi
 
-# 2nd Level Narrative Design leading from 1st Level
-
-The hero has found himself infront of Asgard walls where the The Threshold Guardians (Asgardian Soldiers) resides, guiding their realm against instruders. After the hero defeats The Threshold Guardians, he meets Heimdall and test the hero abilities before the final showdown with Odin, The Shadow. Odin will explain the requirements and once again test the hero abilities before granting him the entry of Valhalla. Once he is satisfied with the result of the hero capabilities, he will grant him the entry of Valhalla where the hero will join his fallen allies.
-
-
 # Moodboard
 
 <img width="824" height="929" alt="Moodboards 2" src="https://github.com/user-attachments/assets/58c9bdfd-f37c-49ba-958f-213479bd61f2" />
@@ -31,4 +26,6 @@ This is the first map design based on the node map. In the first area, the playe
 
 The overall story has been outlined in this map design. The story between two levels is as follows:
 
-Level 1 will introduce the hero's journey where the players will control. They 
+Level 1 will introduce the hero's journey where the players will control. The hero die in battle but the main character was captured during battle and killed without honour kind of thing so he wasn't allowed in Valhalla. At the start of the level the main character wakes up in like a big grave behind the village of the people that killed him, and he sees a big like magic hill in the distance which he can use to get into Asgard and fight his way through to speak to Odin and get into Valhalla with his brothers and stuff. so he fights through the village and the way up the hill to the ritual site where he can get into Asgard where he carries on towards Odin.
+
+Level 2 will follow after Level where the hero has found himself infront of Asgard walls where the The Threshold Guardians (Asgardian Soldiers) resides, guiding their realm against instruders. After the hero defeats The Threshold Guardians, he meets Heimdall and test the hero abilities before the final showdown with Odin, The Shadow. Odin will explain the requirements and once again test the hero abilities before granting him the entry of Valhalla. Once he is satisfied with the result of the hero capabilities, he will grant him the entry of Valhalla where the hero will join his fallen allies.
