@@ -4,3 +4,5 @@ After getting useful feedback from the playtest, there was mixture of reviews fo
 
 <img width="1024" height="512" alt="Second Iteration" src="https://github.com/user-attachments/assets/63be6875-2ca2-45b5-88d5-52ef3d235a5d" />
 
+Up until second and final playtest, binding and making sure the damage output updates onto the Health Bar to the Boss Enemy and credit to person who created the door mechanic with the cutscene, it was placed in the Asgard walls.
+
