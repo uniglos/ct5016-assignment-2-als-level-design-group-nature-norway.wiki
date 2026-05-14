@@ -16,8 +16,8 @@ Kratos was the primary mentor to Atreus in God of War (2018), but when Mimir joi
 Overall, Game Science (2024) and Santa Monica Studio (2022) have developed these two popular action-adventure games in their unique way. For example, Black Myth: Wukong uses a narrative story as well as balancing the fast-pacing combat and enemies in the environment. Furthermore, God of War Ragnarok uses a continuous narrative story from God of War (2018) with its unique combat and returning puzzle mechanics that the players recognise.
 
 # References
-https://www.rockpapershotgun.com/black-myth-wukong-journal-entries 10/02/2026
+Stella, M (2025), _Black Myth Wukong Journal Entries: All Characters and Yaoguai_ Available at: https://www.rockpapershotgun.com/black-myth-wukong-journal-entries (Accessed: 10/02/2026)
 
-https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ 10/02/2026
+Leeds, J (2024) _Black Myth: Wukong - Four Banes Effect_ Available at: https://gamerant.com/what-are-four-banes-effects-black-myth-wukong/ (Accessed: 10/02/2026)
 
-https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions 12/02/2026
+https://www.ign.com/wikis/god-of-war-ragnarok/All_Nornir_Chests_Locations_and_Solutions (Accessed: 12/02/2026)
