@@ -7,10 +7,10 @@ After getting feedback from the 2nd playtest, the average enjoyable is 6.86/10 w
 <img width="1024" height="512" alt="Final iteration" src="https://github.com/user-attachments/assets/f37b22c5-8ad1-4d09-b9cb-66813ae30c9a" />
 
 ## Boss Enemy Health Bar 
-The first thing that was need to be fixed was the health bar again as it wasn't updating accurately, this was the annoying process where the obvious float was already built in to the boss enemy itself without having it to create another one so deleting extra float resolved the issue.
+The first thing that needs to be fixed was the health bar again as it wasn't updating accurately, this was the annoying process where the obvious float was already built in to the boss enemy itself without having it to create another one so deleting extra float resolved the issue.
 
 ## Bow and Arrow Mechanic
-The next part was to sort out the Bow and Arrow Mechanic as this was going to be one of the many weapons that the player will use in their arsenal. Setting the firing, reload, unequipping/equipping, holstering and pickup was quite easy as it is using same blueprint from the pistol and assault rife code but tweak it to the 
+The next part was to sort out the Bow and Arrow Mechanic as this was going to be one of the many weapons that the player will use in their arsenal. Setting the firing, reload, unequipping/equipping, holstering and pickup was quite easy as it is using same blueprint from the pistol and assault rifle code but tweak it to the 
 Bow and Arrow Version. The bug that occurred during the testing is the bow was overlapping another bow when equipping. After countless of hours of searching for this issue, all it took was to turn off the visibility in one of the blueprints.
 
 ## Custom Arrow Model for Pickups
