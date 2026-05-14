@@ -4,7 +4,7 @@
 
 <img width="824" height="929" alt="Moodboards 2" src="https://github.com/user-attachments/assets/58c9bdfd-f37c-49ba-958f-213479bd61f2" />
 
-This moodboard displays the initial concept for the action- adventure level design assignment. After gather different ideas for the both first and second level with the narrative and potential upcoming mechanics. The map will be based in a "Nature Norway" environment setting. The second level will focus on more of the combat in the end the story.
+This moodboard displays the initial concept for the action- adventure level design assignment. After gathering different ideas for both first and second level with the narrative and potential upcoming mechanics. The map will be based in a "Nature Norway" environment setting. The second level will focus on more of the combat in the end the story.
 
 # Potential Mechanics
 
