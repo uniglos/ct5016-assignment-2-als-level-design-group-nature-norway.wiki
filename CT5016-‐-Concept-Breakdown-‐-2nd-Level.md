@@ -10,7 +10,7 @@ This moodboard displays the initial concept for the action- adventure level desi
 
 * A Boss Fight
 * Finding the Asgard Rune Key and Unlock the Realm Door (Key and Door)
-* Rune Fire Magic with bar that depletes when used but slowly regains or pickup the Orbs
+* Rune Fire Magic with bar that depletes when used but slowly regains or picking up the Orbs
 
 # Node Maps
 
