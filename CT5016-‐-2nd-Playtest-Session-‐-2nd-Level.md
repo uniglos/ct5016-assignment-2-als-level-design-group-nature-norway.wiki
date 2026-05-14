@@ -11,3 +11,6 @@
 
 # Negative Feedback
 
+<img width="1024" height="512" alt="image" src="https://github.com/user-attachments/assets/66ed13b0-6530-49e6-99dd-fd354af8264c" />
+
+36% of people have stated that the boss should be more difficult and make it longer.
