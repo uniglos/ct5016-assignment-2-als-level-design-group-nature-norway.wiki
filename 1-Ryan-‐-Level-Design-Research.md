@@ -13,5 +13,5 @@ In contrast, Control utilises combat encounters set in large, open and highly ve
   
 References  
 
-Whyte, K (2023) 'Level Design Analysis - Control' https://www.linkedin.com/pulse/level-design-analysis-control-khai-whyte-dt3ie  
-Johal, S (2020) 'Level Design Case Study - Recreating the First Level in God of War (2018)' https://www.gamedeveloper.com/design/level-design-case-study---recreating-the-first-level-in-god-of-war-2018-
+Whyte, K (2023) '_Level Design Analysis - Control_' https://www.linkedin.com/pulse/level-design-analysis-control-khai-whyte-dt3ie  
+Johal, S (2020) '_Level Design Case Study - Recreating the First Level in God of War (2018)_' https://www.gamedeveloper.com/design/level-design-case-study---recreating-the-first-level-in-god-of-war-2018-
